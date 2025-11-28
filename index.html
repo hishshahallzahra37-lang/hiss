@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Model Baju Pendek Trending</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>30 Model Baju Pendek Terbaru & Trending</h1>
+        <p>Kumpulan model baju pendek modern, kekinian, dan paling diminati tahun ini.</p>
+    </header>
+
+    <div class="container">
+
+        <!-- 20 Baju Model Terbaru & Trending -->
+        <h2>⭐ 20 Model Baju Pendek Terbaru</h2>
+        <div class="grid">
+
+            <!-- MODEL 1–20 -->
+            <script>
+                const trending = [
+                    "Casual T-Shirt Oversize",
+                    "Crop Top Streetwear",
+                    "Blouse Minimalist Short",
+                    "Kaos Monochrome Trendy",
+                    "T-Shirt Graphic Bold",
+                    "Kaos Premium Cotton",
+                    "Kaos Sporty Dryfit",
+                    "Kaos Retro 90s Print",
+                    "Kemeja Pendek Linen",
+                    "Kaos Korean Style",
+                    "Blouse Ruffle Modern",
+                    "Kaos Summer Breeze",
+                    "Kaos Pastel Aesthetic",
+                    "Kaos Basic High Quality",
+                    "Kaos V-Neck Casual",
+                    "Kaos Warna Earth Tone",
+                    "Kaos Hoodie Pendek",
+                    "Kaos Japanese Graphic",
+                    "Kaos Tie Dye",
+                    "Kaos Elegant Minimalist"
+                ];
+
+                trending.forEach((name, index) => {
+                    document.write(`
+                        <div class="card">
+                            <img src="https://source.unsplash.com/400x500/?tshirt,fashion,${index}" alt="${name}">
+                            <h3>${name}</h3>
+                            <a class="btn" href="https://unsplash.com/s/photos/tshirt-fashion" target="_blank">
+                                Lihat Detail
+                            </a>
+                        </div>
+                    `);
+                });
+            </script>
+
+        </div>
+
+        <!-- 10 Model Tambahan -->
+        <h2>✨ 10 Model Baju Pendek Lainnya</h2>
+        <div class="grid">
+
+            <script>
+                const extra = [
+                    "Kaos Simple Daily",
+                    "Kaos Raglan Pendek",
+                    "Kaos Soft Cotton",
+                    "Kaos Santai Summer",
+                    "Kaos Kancing Depan",
+                    "Kemeja Pendek Casual",
+                    "Blouse Elegant Soft",
+                    "Kaos Aesthetic Indie",
+                    "Kaos Fashion Street",
+                    "Kaos Harian Wanita"
+                ];
+
+                extra.forEach((name, index) => {
+                    document.write(`
+                        <div class="card">
+                            <img src="https://source.unsplash.com/400x500/?clothes,fashion,${index+30}" alt="${name}">
+                            <h3>${name}</h3>
+                            <a class="btn" href="https://unsplash.com/s/photos/clothes-fashion" target="_blank">
+                                Lihat Detail
+                            </a>
+                        </div>
+                    `);
+                });
+            </script>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Fashion Gallery – Model Baju Pendek Trending</p>
+    </footer>
+
+</body>
+</html>
